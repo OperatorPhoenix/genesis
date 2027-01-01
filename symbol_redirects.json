@@ -1,0 +1,491 @@
+{
+  "schema_version": "open-library-symbol-redirects/v1",
+  "redirects": [
+    {
+      "source_file": "GeodesicActiveFiberLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ActiveFiberLaws",
+      "public_module": "Genesis.ActiveFiberLaws",
+      "source_sha256": "ac043654c8f45812fe67f036c9a5bb0edc1e09d4cd777eb7018e2c4aff3ec2da"
+    },
+    {
+      "source_file": "GeodesicAdaptedLaws.lean",
+      "legacy_geodesic_module": "Geodesic.AdaptedLaws",
+      "public_module": "Genesis.AdaptedLaws",
+      "source_sha256": "044791ff13576240c2bd40eb1427e3f52f538aa44246d558e1bc2c7a4981df63"
+    },
+    {
+      "source_file": "GeodesicBarrierLaws.lean",
+      "legacy_geodesic_module": "Geodesic.BarrierLaws",
+      "public_module": "Genesis.BarrierLaws",
+      "source_sha256": "76d309a42d9cdba5ec8048d7b219aef45a019e7e19e7d0cb285d1239351146e1"
+    },
+    {
+      "source_file": "GeodesicBathLaws.lean",
+      "legacy_geodesic_module": "Geodesic.BathLaws",
+      "public_module": "Genesis.BathLaws",
+      "source_sha256": "e333ed71b22e0f9aec9b5cfb5064054fbd01520c6bedeb1367946c667a999683"
+    },
+    {
+      "source_file": "GeodesicBellLaws.lean",
+      "legacy_geodesic_module": "Geodesic.BellLaws",
+      "public_module": "Genesis.BellLaws",
+      "source_sha256": "85fc67da0f1b66a3c8b3c3722c1ec945bdaefc9c3513608c602c02b7da76a343"
+    },
+    {
+      "source_file": "GeodesicBindingLaws.lean",
+      "legacy_geodesic_module": "Geodesic.BindingLaws",
+      "public_module": "Genesis.BindingLaws",
+      "source_sha256": "83b4908be69d00da3e7443bd07a381c8c2d098a1a69970be6730ac5cab4db508"
+    },
+    {
+      "source_file": "GeodesicBranchesLaws.lean",
+      "legacy_geodesic_module": "Geodesic.BranchesLaws",
+      "public_module": "Genesis.BranchesLaws",
+      "source_sha256": "b89a4dcc1177a256fe8b7c265e1a386cd6644b3c66c93a876d6c4ff8d7d85e88"
+    },
+    {
+      "source_file": "GeodesicCarryLaws.lean",
+      "legacy_geodesic_module": "Geodesic.CarryLaws",
+      "public_module": "Genesis.CarryLaws",
+      "source_sha256": "520b5cc9a6b90ca600580a903614d3613c0896602c12a3b860ff3a1a8e2d5750"
+    },
+    {
+      "source_file": "GeodesicCenterRepairLaws.lean",
+      "legacy_geodesic_module": "Geodesic.CenterRepairLaws",
+      "public_module": "Genesis.CenterRepairLaws",
+      "source_sha256": "d7fe5e2c8bb0994ed98cff19993ba4936dac76a1ee79bd82e08868daa605c59b"
+    },
+    {
+      "source_file": "GeodesicChainLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ChainLaws",
+      "public_module": "Genesis.ChainLaws",
+      "source_sha256": "4032dd2dd1d4c77b12b4b23559cba492a880d5974923ca7a036408d2ee339e9b"
+    },
+    {
+      "source_file": "GeodesicChosenEnergyLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ChosenEnergyLaws",
+      "public_module": "Genesis.ChosenEnergyLaws",
+      "source_sha256": "b1f7e9afe146bc448cc6f73c28ae4f6a62291de625d8ae5a922c194a54eac959"
+    },
+    {
+      "source_file": "GeodesicCoastLaws.lean",
+      "legacy_geodesic_module": "Geodesic.CoastLaws",
+      "public_module": "Genesis.CoastLaws",
+      "source_sha256": "8f561e73b44af7f0eee12fbefb8bfd9aa25e3d4fe8016023f15c5b6b4c220937"
+    },
+    {
+      "source_file": "GeodesicCurrentLaws.lean",
+      "legacy_geodesic_module": "Geodesic.CurrentLaws",
+      "public_module": "Genesis.CurrentLaws",
+      "source_sha256": "f8af299446579d6274e158ffe70529842c1afafe758e3aa67e4bafe339ad0b67"
+    },
+    {
+      "source_file": "GeodesicDivergenceLaws.lean",
+      "legacy_geodesic_module": "Geodesic.DivergenceLaws",
+      "public_module": "Genesis.DivergenceLaws",
+      "source_sha256": "f63b6fe7fbd770ac26813c462299a4d5336db20f2e4a006680e4cbcb3310a389"
+    },
+    {
+      "source_file": "GeodesicDressedLaws.lean",
+      "legacy_geodesic_module": "Geodesic.DressedLaws",
+      "public_module": "Genesis.DressedLaws",
+      "source_sha256": "c8396edfac9103c7dc23a411bfdb07a1be41e22d6c197250da903223daeda3b5"
+    },
+    {
+      "source_file": "GeodesicDriftLaws.lean",
+      "legacy_geodesic_module": "Geodesic.DriftLaws",
+      "public_module": "Genesis.DriftLaws",
+      "source_sha256": "b79dedf29670ba8f88787d268e7283579b5a71eadec1c8097b34d02e063f2813"
+    },
+    {
+      "source_file": "GeodesicEdgeLaws.lean",
+      "legacy_geodesic_module": "Geodesic.EdgeLaws",
+      "public_module": "Genesis.EdgeLaws",
+      "source_sha256": "f1c7e3c655a96e2f78cfb40a6bab3cfca5de15cb04106ecbecb3d7f0c63fe28d"
+    },
+    {
+      "source_file": "GeodesicEscapeConeLaws.lean",
+      "legacy_geodesic_module": "Geodesic.EscapeConeLaws",
+      "public_module": "Genesis.EscapeConeLaws",
+      "source_sha256": "0364c5e9ef0c24bc6e9aa970fe65cb14e9a6c8b6fbdd1e2ead182a403c62aa81"
+    },
+    {
+      "source_file": "GeodesicExchangeLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ExchangeLaws",
+      "public_module": "Genesis.ExchangeLaws",
+      "source_sha256": "b8befb43b4e1f5ead8b924025aec2faf31a1d67ffa967c4ddebba0e204a2fce3"
+    },
+    {
+      "source_file": "GeodesicFabricLaws.lean",
+      "legacy_geodesic_module": "Geodesic.FabricLaws",
+      "public_module": "Genesis.FabricLaws",
+      "source_sha256": "8945199b2862b283ebb89c9c22d00bfe836734a22226d0fb36e468c628cbeb14"
+    },
+    {
+      "source_file": "GeodesicFeedbackLaws.lean",
+      "legacy_geodesic_module": "Geodesic.FeedbackLaws",
+      "public_module": "Genesis.FeedbackLaws",
+      "source_sha256": "f75c8cf34e1132dcce21e4b1ff53e5b16241b723201a329e2fb822e65ca400c8"
+    },
+    {
+      "source_file": "GeodesicFlashLaws.lean",
+      "legacy_geodesic_module": "Geodesic.FlashLaws",
+      "public_module": "Genesis.FlashLaws",
+      "source_sha256": "882fb138998b452e0214ac9ab82a863ab4477e0c505ee1b75ad12ec88ff4f81f"
+    },
+    {
+      "source_file": "GeodesicGapTrialLaws.lean",
+      "legacy_geodesic_module": "Geodesic.GapTrialLaws",
+      "public_module": "Genesis.GapTrialLaws",
+      "source_sha256": "e3083a72dc4a3d5d0c226d884652801dbfa1273cbf1e5f075b70e3501c181bbb"
+    },
+    {
+      "source_file": "GeodesicGrainLaws.lean",
+      "legacy_geodesic_module": "Geodesic.GrainLaws",
+      "public_module": "Genesis.GrainLaws",
+      "source_sha256": "10af3ceca20e497b2a574628c8f48721b25f374ae4bab6e5f73e37201cad09f0"
+    },
+    {
+      "source_file": "GeodesicGrowthLaws.lean",
+      "legacy_geodesic_module": "Geodesic.GrowthLaws",
+      "public_module": "Genesis.GrowthLaws",
+      "source_sha256": "88370f6b5c15cf189c623cdc26ba3c0152bbfb0522cf3ade7629f88cda8183b5"
+    },
+    {
+      "source_file": "GeodesicGuideLaws.lean",
+      "legacy_geodesic_module": "Geodesic.GuideLaws",
+      "public_module": "Genesis.GuideLaws",
+      "source_sha256": "13dc52d338cdbe7d374b3e2caecc97d2e2285cb1c166c2c2761bf16af78f5458"
+    },
+    {
+      "source_file": "GeodesicInteractionLaws.lean",
+      "legacy_geodesic_module": "Geodesic.InteractionLaws",
+      "public_module": "Genesis.InteractionLaws",
+      "source_sha256": "39ee52fc203285b4f157aabc0f4f4802bf437c680f3b53b0344f472dfd4ae75f"
+    },
+    {
+      "source_file": "GeodesicJetLaws.lean",
+      "legacy_geodesic_module": "Geodesic.JetLaws",
+      "public_module": "Genesis.JetLaws",
+      "source_sha256": "48fea5b70c83fa1bc0f6e077f53343cc6915fd3d9900eaca697789d714f95185"
+    },
+    {
+      "source_file": "GeodesicLinkLaws.lean",
+      "legacy_geodesic_module": "Geodesic.LinkLaws",
+      "public_module": "Genesis.LinkLaws",
+      "source_sha256": "b6351a912f0c29f6a6d5a137dbeaccd935dce48df146a190937c5145db7bfa5d"
+    },
+    {
+      "source_file": "GeodesicLinkPropagationLaws.lean",
+      "legacy_geodesic_module": "Geodesic.LinkPropagationLaws",
+      "public_module": "Genesis.LinkPropagationLaws",
+      "source_sha256": "ed5d1f2d9b1e97cb43c768fda15b4400d0c30135e74884be7f43fa0853c09811"
+    },
+    {
+      "source_file": "GeodesicLocalMomentLaws.lean",
+      "legacy_geodesic_module": "Geodesic.LocalMomentLaws",
+      "public_module": "Genesis.LocalMomentLaws",
+      "source_sha256": "ab3b9c834b99fe9b4b3896f4015c19c5cef28c686502ce50b524290983417380"
+    },
+    {
+      "source_file": "GeodesicManyLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ManyLaws",
+      "public_module": "Genesis.ManyLaws",
+      "source_sha256": "c7d7fc9ac0397799d5169bba22faa06360c42e4a0d1b71b9ae2fc69d520ce64b"
+    },
+    {
+      "source_file": "GeodesicMediumLaws.lean",
+      "legacy_geodesic_module": "Geodesic.MediumLaws",
+      "public_module": "Genesis.MediumLaws",
+      "source_sha256": "b27bfc4167b03c78ca91b941b78f04366b450628b5f68d5012f2e87e5ae98da7"
+    },
+    {
+      "source_file": "GeodesicMergerLaws.lean",
+      "legacy_geodesic_module": "Geodesic.MergerLaws",
+      "public_module": "Genesis.MergerLaws",
+      "source_sha256": "2a60e76d6183bff22fd31d68a8a276e85d556bf5357114144e46e95323fcb523"
+    },
+    {
+      "source_file": "GeodesicMovingSquareLaws.lean",
+      "legacy_geodesic_module": "Geodesic.MovingSquareLaws",
+      "public_module": "Genesis.MovingSquareLaws",
+      "source_sha256": "1f1ea71639919a22ed4c378d80cd5e1a8087255737fce221a88384d78b8203c6"
+    },
+    {
+      "source_file": "GeodesicMutualLaws.lean",
+      "legacy_geodesic_module": "Geodesic.MutualLaws",
+      "public_module": "Genesis.MutualLaws",
+      "source_sha256": "af3c84dc7a274bea8642b26ad9b6f9cbaec44c948f5508ba70bf3a7c1fe61bec"
+    },
+    {
+      "source_file": "GeodesicNodeLaws.lean",
+      "legacy_geodesic_module": "Geodesic.NodeLaws",
+      "public_module": "Genesis.NodeLaws",
+      "source_sha256": "85bc1762a10045c21a1ed5a3fd7e4f6c2dbf151fb12387551735f815b9adc83e"
+    },
+    {
+      "source_file": "GeodesicNormalizedLaws.lean",
+      "legacy_geodesic_module": "Geodesic.NormalizedLaws",
+      "public_module": "Genesis.NormalizedLaws",
+      "source_sha256": "cebd08b34ba79af935058776d7e495dae2dea033e362cbdfe9dd0f9527e4c143"
+    },
+    {
+      "source_file": "GeodesicOutflowLaws.lean",
+      "legacy_geodesic_module": "Geodesic.OutflowLaws",
+      "public_module": "Genesis.OutflowLaws",
+      "source_sha256": "a4ba0224cd5dd0a7a744e94b16103ccc704f344aff1b2f6f98d8061aa62d3137"
+    },
+    {
+      "source_file": "GeodesicPassiveLaws.lean",
+      "legacy_geodesic_module": "Geodesic.PassiveLaws",
+      "public_module": "Genesis.PassiveLaws",
+      "source_sha256": "48c544d67556bdb8ed5ccdb713bd4c1496fab299c35dd985905b704b610d9374"
+    },
+    {
+      "source_file": "GeodesicPhaseReadLaws.lean",
+      "legacy_geodesic_module": "Geodesic.PhaseReadLaws",
+      "public_module": "Genesis.PhaseReadLaws",
+      "source_sha256": "18611a4c10618b5ffd84616da58b5ac042e6f2a6a4781f55d2bf1fb2b661e83a"
+    },
+    {
+      "source_file": "GeodesicPinPowerLaws.lean",
+      "legacy_geodesic_module": "Geodesic.PinPowerLaws",
+      "public_module": "Genesis.PinPowerLaws",
+      "source_sha256": "254dba8e184cee9640fe5f0d7b20df81be9504e3ec3edc171a513d67dbf36124"
+    },
+    {
+      "source_file": "GeodesicPlaneLaws.lean",
+      "legacy_geodesic_module": "Geodesic.PlaneLaws",
+      "public_module": "Genesis.PlaneLaws",
+      "source_sha256": "110d8628484dacb8408bffaa89f63a298019230b6ce4603acd7cb5356fdec994"
+    },
+    {
+      "source_file": "GeodesicPoolingLaws.lean",
+      "legacy_geodesic_module": "Geodesic.PoolingLaws",
+      "public_module": "Genesis.PoolingLaws",
+      "source_sha256": "08312f8348296ee53470466fbd24af79540337726c533c21339480773caf52c2"
+    },
+    {
+      "source_file": "GeodesicPrecisionLaws.lean",
+      "legacy_geodesic_module": "Geodesic.PrecisionLaws",
+      "public_module": "Genesis.PrecisionLaws",
+      "source_sha256": "4f2dc623d39d9be60fa80587c401eb5e155599c67c81b9bd2a95067776a1073f"
+    },
+    {
+      "source_file": "GeodesicPredictionLaws.lean",
+      "legacy_geodesic_module": "Geodesic.PredictionLaws",
+      "public_module": "Genesis.PredictionLaws",
+      "source_sha256": "8641b93ef9dd4b8dc6944d974ac501095c841ce01f6ccd1d6241d00ea8463583"
+    },
+    {
+      "source_file": "GeodesicProbeLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ProbeLaws",
+      "public_module": "Genesis.ProbeLaws",
+      "source_sha256": "ebde8481b70051d752230371df26c823adfbf4a7649f2ffe891a5ab142b0c98b"
+    },
+    {
+      "source_file": "GeodesicProfileLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ProfileLaws",
+      "public_module": "Genesis.ProfileLaws",
+      "source_sha256": "8ffbc1ee5605d9010d1375202642cd3cf6c81b00fd6da9ffdd06ea052b5d42c1"
+    },
+    {
+      "source_file": "GeodesicReciprocalLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ReciprocalLaws",
+      "public_module": "Genesis.ReciprocalLaws",
+      "source_sha256": "941f20da5e77d7d3168b1f75459f399ce72cbe5a0cd53286d9bc1dae9c30c9e7"
+    },
+    {
+      "source_file": "GeodesicRecoilLaws.lean",
+      "legacy_geodesic_module": "Geodesic.RecoilLaws",
+      "public_module": "Genesis.RecoilLaws",
+      "source_sha256": "759ea259aca9703f808fec09ff6a963a3f4db2124f6b32c2bcf3567abd4770cd"
+    },
+    {
+      "source_file": "GeodesicRecordLaws.lean",
+      "legacy_geodesic_module": "Geodesic.RecordLaws",
+      "public_module": "Genesis.RecordLaws",
+      "source_sha256": "034ccd209fcc9bb365d3bc389e45eb24ccdaf0b0e5a0f608cede3f90cbbfb044"
+    },
+    {
+      "source_file": "GeodesicRecoveryLaws.lean",
+      "legacy_geodesic_module": "Geodesic.RecoveryLaws",
+      "public_module": "Genesis.RecoveryLaws",
+      "source_sha256": "7cfdcbc9d7921bcee28e3eb42ef8e01555c96b14d690df2be88928e44fc8d22e"
+    },
+    {
+      "source_file": "GeodesicReferenceLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ReferenceLaws",
+      "public_module": "Genesis.ReferenceLaws",
+      "source_sha256": "76e36ec9ba9146a99f0ac4086f75efeb6fcbc07744bab424f3286cb30aa0f8ce"
+    },
+    {
+      "source_file": "GeodesicRemoteConeLaws.lean",
+      "legacy_geodesic_module": "Geodesic.RemoteConeLaws",
+      "public_module": "Genesis.RemoteConeLaws",
+      "source_sha256": "028f376063069ee3d954122d5a5839475463080e0524a9d787e538e2153a87ca"
+    },
+    {
+      "source_file": "GeodesicResonanceLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ResonanceLaws",
+      "public_module": "Genesis.ResonanceLaws",
+      "source_sha256": "8ce7885a36bfb659e765989099f9f19d619bae53c8e6a6000cea5ef8d08207ef"
+    },
+    {
+      "source_file": "GeodesicRetentionLaws.lean",
+      "legacy_geodesic_module": "Geodesic.RetentionLaws",
+      "public_module": "Genesis.RetentionLaws",
+      "source_sha256": "1052200515f3a09850ed384553513cdad2033ba41b631a24f2419bc61e9afa45"
+    },
+    {
+      "source_file": "GeodesicReturnLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ReturnLaws",
+      "public_module": "Genesis.ReturnLaws",
+      "source_sha256": "4b972b8e6cb86c7afccbc48d659c53501870ca8036b9466a7c469e320fb8bc9a"
+    },
+    {
+      "source_file": "GeodesicRotationLaws.lean",
+      "legacy_geodesic_module": "Geodesic.RotationLaws",
+      "public_module": "Genesis.RotationLaws",
+      "source_sha256": "96b077663fb32250e93fe514c855fcbe700832eafe392096ada533cf6f41eff4"
+    },
+    {
+      "source_file": "GeodesicScatterBoundLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ScatterBoundLaws",
+      "public_module": "Genesis.ScatterBoundLaws",
+      "source_sha256": "366dee88255c529e7faf2c6fe3a8b0f88fae15693af25d81ae5ed40934242b7c"
+    },
+    {
+      "source_file": "GeodesicScatterLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ScatterLaws",
+      "public_module": "Genesis.ScatterLaws",
+      "source_sha256": "c3483c08a73ac016d048639b36c210427d2f9b0838e19961cbfc7e52cf168548"
+    },
+    {
+      "source_file": "GeodesicSelectionLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SelectionLaws",
+      "public_module": "Genesis.SelectionLaws",
+      "source_sha256": "17470d1dcf763c875a13a6c6f3491d3bc9f87bd150fd11aa8dbb35247099888e"
+    },
+    {
+      "source_file": "GeodesicSettlingLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SettlingLaws",
+      "public_module": "Genesis.SettlingLaws",
+      "source_sha256": "b23f2b7dc7358fe77cdf70c653fc38baf842eaab0f194e5f51cbd265446ecb40"
+    },
+    {
+      "source_file": "GeodesicShuntLaws.lean",
+      "legacy_geodesic_module": "Geodesic.ShuntLaws",
+      "public_module": "Genesis.ShuntLaws",
+      "source_sha256": "25a0810579bba5fd2b968930bb904152400ee06e157c83379838fe36ba13d569"
+    },
+    {
+      "source_file": "GeodesicSourceLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SourceLaws",
+      "public_module": "Genesis.SourceLaws",
+      "source_sha256": "d39844431a47dd8f933c2342e0fb3b5c42220a9baf5906bc1637b8b31dd299c2"
+    },
+    {
+      "source_file": "GeodesicSpectrumLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SpectrumLaws",
+      "public_module": "Genesis.SpectrumLaws",
+      "source_sha256": "0a224db0ed0ba098baf77ea2203d2d1a23f50053b0432a9f69f02d5f62784ad1"
+    },
+    {
+      "source_file": "GeodesicSquareFrameLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SquareFrameLaws",
+      "public_module": "Genesis.SquareFrameLaws",
+      "source_sha256": "14662a1f9929a8db6c17b575c014b4c44e0e23e77007e83cb6f49d23715fd83f"
+    },
+    {
+      "source_file": "GeodesicSquareLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SquareLaws",
+      "public_module": "Genesis.SquareLaws",
+      "source_sha256": "a40fd3de074051551e6164557a1671892062b762b06349314fcc7db3b3ac1765"
+    },
+    {
+      "source_file": "GeodesicStreamLaws.lean",
+      "legacy_geodesic_module": "Geodesic.StreamLaws",
+      "public_module": "Genesis.StreamLaws",
+      "source_sha256": "58d63ba6caf4416bb9208f0804f0da64cdb2636fef0d1d4c85e5a53c851681fb"
+    },
+    {
+      "source_file": "GeodesicSurvivorLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SurvivorLaws",
+      "public_module": "Genesis.SurvivorLaws",
+      "source_sha256": "cfaf14db19faedfb7c649652825bdc00b472c0c29a897fcecbb61f88941b0ed7"
+    },
+    {
+      "source_file": "GeodesicSymmetryLaws.lean",
+      "legacy_geodesic_module": "Geodesic.SymmetryLaws",
+      "public_module": "Genesis.SymmetryLaws",
+      "source_sha256": "6c3fd24b2739b8d70177e3a6d3f52bbc9f9d43ac371cb2ac54b73bfd5e068fc0"
+    },
+    {
+      "source_file": "GeodesicTailLaws.lean",
+      "legacy_geodesic_module": "Geodesic.TailLaws",
+      "public_module": "Genesis.TailLaws",
+      "source_sha256": "c0f601f91233f0caa24320b69beddf4031c7e37e3053697921a05b221348bd2a"
+    },
+    {
+      "source_file": "GeodesicTransferLaws.lean",
+      "legacy_geodesic_module": "Geodesic.TransferLaws",
+      "public_module": "Genesis.TransferLaws",
+      "source_sha256": "4fbbfd489005ab1f108da5564cdf846c89d2b6c874c044e619b84e0bb26fbb1e"
+    },
+    {
+      "source_file": "GeodesicTransferPortLaws.lean",
+      "legacy_geodesic_module": "Geodesic.TransferPortLaws",
+      "public_module": "Genesis.TransferPortLaws",
+      "source_sha256": "be4484700185181a7a5f433cc944d49c2d89d641c9e7211d87d9bbad3e6d2362"
+    },
+    {
+      "source_file": "GeodesicTransportLaws.lean",
+      "legacy_geodesic_module": "Geodesic.TransportLaws",
+      "public_module": "Genesis.TransportLaws",
+      "source_sha256": "1319b482b33da3fdc9d53bf808fec459ffae577f0f707766b3ebda8a71e02d30"
+    },
+    {
+      "source_file": "GeodesicTurnFloorLaws.lean",
+      "legacy_geodesic_module": "Geodesic.TurnFloorLaws",
+      "public_module": "Genesis.TurnFloorLaws",
+      "source_sha256": "5533db9c09b4b2206f1829a17ff8e7a253563854b0f124f7d254b09f10aeb96a"
+    },
+    {
+      "source_file": "GeodesicVelocityLaws.lean",
+      "legacy_geodesic_module": "Geodesic.VelocityLaws",
+      "public_module": "Genesis.VelocityLaws",
+      "source_sha256": "d1d08284232769b64c79e4c85b82d2a68a8a234d50329611280ebdc421990109"
+    },
+    {
+      "source_file": "GeodesicVirialLaws.lean",
+      "legacy_geodesic_module": "Geodesic.VirialLaws",
+      "public_module": "Genesis.VirialLaws",
+      "source_sha256": "222adb82c3a3d5bbfdc66f71904c58db16ad9ce77860a0a87f89c1cdd890e0fc"
+    },
+    {
+      "source_file": "GeodesicWedgeLaws.lean",
+      "legacy_geodesic_module": "Geodesic.WedgeLaws",
+      "public_module": "Genesis.WedgeLaws",
+      "source_sha256": "a0300eacc6a7cf3155f1c825a70d8b33fa059c83f3ba1207ebbd523a5bcd4230"
+    },
+    {
+      "source_file": "GeodesicWingLaws.lean",
+      "legacy_geodesic_module": "Geodesic.WingLaws",
+      "public_module": "Genesis.WingLaws",
+      "source_sha256": "8e0d50b5e2e27b341ef8aa6e4dfbc4627f5c97cf7e78f89e5e5fed8ec0a625fd"
+    },
+    {
+      "source_file": "GeodesicWitnessLaws.lean",
+      "legacy_geodesic_module": "Geodesic.WitnessLaws",
+      "public_module": "Genesis.WitnessLaws",
+      "source_sha256": "8f34f7ff7a87a558a28d816c8f22616c1ee9a4779fc974a41a6916be453849f3"
+    },
+    {
+      "source_file": "GeodesicWordLaws.lean",
+      "legacy_geodesic_module": "Geodesic.WordLaws",
+      "public_module": "Genesis.WordLaws",
+      "source_sha256": "3e3cd27c86404a3451886fb86b3b11ceabd3082bfe33bdf7f8070f4a7ce41acc"
+    }
+  ]
+}

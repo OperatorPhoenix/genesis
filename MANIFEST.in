@@ -1,0 +1,4 @@
+include LICENSE CITATION.cff README.md REFERENCE.md pyproject.toml lakefile.toml lake-manifest.json lean-toolchain Genesis.lean public_theorem_index.json symbol_redirects.json release_manifest.json
+recursive-include Genesis *.lean
+recursive-include src/genesis_dynamics *.py *.json *.html *.css *.js *.sha256 *.md *.c *.lean
+recursive-include tests *.py

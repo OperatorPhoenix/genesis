@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GENESIS · Encounter archive</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1319;color:#e7ecef;font:15px/1.55 system-ui;margin:3vw auto;padding:0 3vw;max-width:1320px}
+a,small{color:#82d5c3}small{letter-spacing:.14em;font-weight:650}h1{font-weight:500;font-size:clamp(25px,4vw,42px);margin:8px 0}label,p{color:#aec2ce}
+header,nav,.strip{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}
+button,select{font:inherit;background:#182632;color:inherit;border:1px solid #405562;border-radius:6px;padding:8px 12px;cursor:pointer}select{display:block;max-width:100%}button:hover{border-color:#70d5bf}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+article{padding:13px;border:1px solid #263943;border-radius:10px;background:#111e26}
+canvas{display:block;width:100%;margin:10px auto 0;image-rendering:pixelated}
+input{accent-color:#77d5c4;flex:1;min-width:120px}output{font-variant-numeric:tabular-nums}
+pre{max-height:330px;overflow:auto;color:#b7d7cb}#data{color:#ffce88}#play{background:#84dbc1;color:#13212a;min-width:88px}
+@media(max-width:720px){section{grid-template-columns:1fr 1fr;gap:7px}article{padding:7px;font-size:12px}article:last-child{grid-column:span 2;width:70%;margin:auto}}
+</style>
+<header><small>ARCHĒ &nbsp; / &nbsp; GENESIS &nbsp; + &nbsp; REPLAY</small><a href="/?rolling">Live laboratory ↗</a></header>
+<h1>Encounter archive</h1>
+<nav><label>Experiment<select id="kind"><option value="m">Exterior modes</option><option value="0">Direct</option><option value="1">Buffered</option></select></label>
+<label>Run · approach / winding A / winding B / phase<select id="run"></select></label>
+<label>Observed channels<select id="layer"><option>Primary</option><option>Relay</option><option>Field</option><option>Complete state</option></select></label>
+<label>Intensity<select id="scale"><option>Linear</option><option>Logarithmic</option></select></label></nav>
+<section><article>Joint state<canvas id="joint"></canvas></article><article>Isolates A + B − vacuum<canvas id="control"></canvas></article><article>Absolute residual<canvas id="delta"></canvas></article></section>
+<div class="strip"><button id="play">Play</button><button id="first">First change</button><input id="time" type="range" min="0" value="0" aria-label="Tick"><output id="tick"></output></div>
+<p id="data"></p><p id="note"></p>
+<p>Each pixel shows the largest absolute coordinate selected at one site. Green shows activity and amber shows deviation. Linear scale clips at 1. Log scale spans 10⁻¹² to 1. The numeric residual uses unscaled values. No particles are inferred from color.</p>
+<article><b>Receiver experiment</b> · select a pixel in the joint state at tick 1 or later
+<label>Channel <select id="coord"></select></label> <button id="knock">Mute strongest input</button>
+<pre id="causal">The twin drops one term for one tick and continues autonomously.</pre></article>
+<details><summary>Receipt and first changed receivers</summary><pre id="record"></pre></details>
+<script src="/encounters.js"></script></html>

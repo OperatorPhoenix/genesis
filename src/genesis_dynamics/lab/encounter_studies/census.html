@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GENESIS · Joint evidence census</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152b38;background:#f4f5f1;font:15px/1.5 system-ui,sans-serif}header{background:#112f3a;color:white;padding:24px 4vw}h1{font:normal clamp(27px,4vw,43px) Georgia;margin:5px 0}small{color:#a8dbca;letter-spacing:.14em}header p{margin:4px 0;color:#deebe9}main{max-width:1660px;margin:auto;padding:22px 4vw}.toolbar,nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}button,input,select{font:inherit;padding:8px 12px;border:1px solid #bbcaca;border-radius:6px;background:white;color:inherit;max-width:100%}button{cursor:pointer}button:hover,button.active{background:#135d59;color:white}button:disabled{opacity:.45}input{flex:1;min-width:210px}#note{margin:8px 0 16px;max-width:95ch}#count{margin-right:auto;font-weight:600}article{background:white;border:1px solid #d4dfdc;border-radius:8px;margin:9px 0;padding:13px 17px;overflow-wrap:anywhere}summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:minmax(130px,1fr) 2fr 2fr;gap:17px}summary:hover strong{color:#116959}b{color:#18655c}em{font-size:13px;color:#516673;font-style:normal}pre{white-space:pre-wrap;max-height:410px;overflow:auto;padding:14px;background:#eff5f4;font:13px/1.55 monospace}details[open] summary{border-bottom:1px solid #ccd7d7;padding-bottom:13px}#footer{color:#526875} @media(max-width:810px){summary{display:block}summary>div{margin:6px 0}button{font-size:13px}}
+</style>
+<header><small>GENESIS &nbsp; / &nbsp; RESEARCH INVENTORY</small><h1>Joint evidence census</h1>
+<p id="headline"></p><p>Each section has its own counting unit. <span id="verdict"></span></p></header>
+<main>
+<nav id="tabs"></nav>
+<p id="note"></p>
+<div class="toolbar"><input aria-label="Search" id="search" placeholder="Search words, run IDs or hashes"><select id="status" aria-label="Status"></select><button id="clear">Clear</button><button id="download">Export selection</button></div>
+<div class="toolbar"><span id="count" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<section id="results"></section>
+<p id="footer">Select a row to inspect its record. Archive outcomes retain the original experiment labels. A wiring hash groups runs without implying common preparation. Scope checks include deliberately unsupported queries. A missing link supplies no parameter count.</p>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const by=id=>document.getElementById(id),data=JSON.parse(by('data').textContent),rows=data.rows;
+const sections=['Campaign by track','Cross-lane matches','Obligations','Joint ledger','Rank controls','Mapped claims','Engine facts','Exclusions','Archive runs','Archived wiring','Roadmap','Scope checks','Research questions','Lean index','Precursors','Audit index','Archive notes','All'];
+const notes={'Cross-lane matches':'These runs share both a configuration and wiring hash within the same assumptions track. Select a row to inspect run IDs. Negative controls stay in the denominator. A positive result in two lanes need not describe the same history.','Campaign by track':'Archived outcomes grouped by lane and assumption track. Open a row for counts by morphology. Use Archived wiring to inspect how outcomes vary within the same wiring.',
+'Obligations':'Each row names a required bridge. The evidence list is a set of leads. Links across different candidates cannot be combined into one witness.',
+'Joint ledger':'The nominal registered clock is one candidate. Free dimensions are local to each experiment. Missing physical bridges stay unpriced. The velocity comparator has separate hypotheses.',
+'Rank controls':'Compare redundant readings, unknown gains and independent observations. Local ranks do not imply a usable noise margin.',
+'Engine facts':'Statements are supported or contradicted within the displayed preparation, grade, observable and horizon. Open the record to see the evidence.',
+'Audit index':'Hash matches show direct coverage by the map or the engine. An indirect dependency can be absent from both lists.',
+'Scope checks':'These queries exercise the engine, including deliberate out-of-scope and conflicting tests. Missing queries do not count research gaps.'};
+const c=data.sections;by('headline').textContent=c['Archive runs']+' archived runs  ·  '+c['Mapped claims']+' mapped claims  ·  '+c['Engine facts']+' engine facts  ·  '+c.Obligations+' obligations';
+by('verdict').textContent='Joint decision · '+data.verdict;let active=sections[0],page=0,selection=[];
+function el(tag,txt){const e=document.createElement(tag);e.textContent=txt;return e}
+const index=rows.map(r=>Object.entries(r).filter(([k])=>k!=='detail').map(([,v])=>v).concat(r.detail?.config_hash||'',r.detail?.notes||'',JSON.stringify(r.detail?.relaxed_assumptions||[]),JSON.stringify(r.detail?.summary_metrics||{})).join(' ').toLowerCase());
+function choose(s){active=s;by('search').value='';by('note').textContent=notes[s]||'Use the filters to inspect individual records. Each row expands to show its scope and source.';
+for(const b of by('tabs').children)b.classList.toggle('active',b.dataset.name===s);
+const menu=by('status');menu.replaceChildren(new Option('All statuses',''));
+for(const t of [...new Set(rows.filter(r=>s==='All'||r.section===s).map(r=>r.status))].sort())menu.add(new Option(t,t));filter()}
+function filter(){const terms=by('search').value.toLowerCase().split(/\s+/),status=by('status').value;
+selection=rows.filter((r,i)=>(active==='All'||r.section===active)&&(!status||status===r.status)&&terms.every(t=>index[i].includes(t)));page=0;render()}
+function render(){const start=page*30,end=Math.min(selection.length,start+30);
+by('count').textContent=(end?start+1:0)+'–'+end+' of '+selection.length+' · '+active;
+by('prev').disabled=!page;by('next').disabled=end===selection.length;
+const results=by('results');results.replaceChildren();
+for(const r of selection.slice(start,end)){
+const a=el('article',''),d=el('details',''),s=el('summary','');
+const id=el('div','');id.append(el('b',r.status),el('div',r.candidate),el('em',r.section+' · '+r.key));
+const g=el('div','');g.append(el('strong',r.grain),el('div',r.bridge));
+const v=el('div','');v.append(el('div',r.result),el('em',r.limit));
+s.append(id,g,v);d.append(s,el('p',r.anchor),el('pre',JSON.stringify(r.detail??r,null,2)));if(['Archived wiring','Cross-lane matches'].includes(r.section)){const jump=el('button','View these runs');jump.onclick=()=>{choose('Archive runs');by('search').value=r.section==='Cross-lane matches'?r.key.split('/').join(' '):r.anchor;filter()};d.append(jump)}a.append(d);results.append(a)}}
+for(const name of sections){const b=el('button',name+' '+(c[name]||rows.length));b.dataset.name=name;b.onclick=()=>choose(name);by('tabs').append(b)}
+by('clear').onclick=()=>choose(active);by('status').onchange=by('search').oninput=filter;
+by('prev').onclick=()=>{page--;render()};by('next').onclick=()=>{page++;render()};
+by('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({inputs:data.inputs,rows:selection})],{type:'application/json'}));a.download='geodesic-selection.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+choose(active)
+</script></html>

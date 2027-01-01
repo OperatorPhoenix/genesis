@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GENESIS · Physics laboratory</title><link rel="stylesheet" href="lab.css"></head>
+<body>
+<header><div class="brand"><svg width="38" height="38" viewBox="-21 -21 42 42" fill="none" stroke="currentColor" stroke-width="1.6"><circle r="18"/><ellipse rx="9" ry="18" transform="rotate(45)"/><ellipse rx="9" ry="18" transform="rotate(-45)"/><circle cy="-18" r="3" fill="currentColor"/></svg>GENESIS</div><div class="subtitle">ARCHĒ &nbsp; / &nbsp; Physics laboratory</div>
+<div class="spacer"></div><button id="research">Discover</button><a id="anchor" hidden target="_blank" href="/map/index.html">Research map ↗</a><button id="save">Save</button><button id="load">Open</button><input id="file" type="file" accept=".json" hidden></header>
+<main>
+<aside class="rail">
+<div class="ey">World library</div><nav id="worlds"></nav>
+<hr><div class="ey">Initial conditions</div>
+<div class="options">
+<label id="headingRow">Seed pattern<select id="heading"><option value="0">Balanced</option><option value="1" selected>East</option><option value="2">South</option><option value="3">West</option><option value="4">North</option></select></label>
+<label id="noiseRow">Initial noise<select id="noise"><option value="0">Off</option><option value="1e-8">± 10⁻⁸</option><option value="1e-7">± 10⁻⁷</option><option value="1e-6">± 10⁻⁶</option><option value=".001">± 0.001</option><option value=".01">± 0.01</option><option value=".05">± 0.05</option><option value=".1">± 0.1</option></select></label>
+<label id="seedRow">Seed<input id="seed" type="number" min="0" max="4294967295" value="42"></label>
+<label id="multRow">Multiplicity<select id="mult"></select></label>
+<label id="dirRow">Orientation<select id="dir"><option value="1">Original</option><option value="-1">Reverse</option></select></label>
+<label id="stimRow" hidden>Preparation<select id="stimulus"><option value="pulse">Pulse +10⁻⁶</option><option value="negative">Pulse −10⁻⁶</option><option value="offset">Imbalance</option><option value="none">Unperturbed</option></select></label><label id="phaseRow"><span id="phaseTitle">Second cell</span><select id="phase"><option value="0">0°</option><option value="1">90°</option><option value="2">180°</option><option value="3">270°</option></select></label>
+<button class="wide" id="reset">Rebuild world</button></div>
+</aside>
+<section>
+<div class="head"><div><div id="source" class="ey"></div><h1 id="title">Starting lab…</h1></div><select aria-label="Observation layer" id="layer"></select></div>
+<div id="deck"><canvas id="space" aria-label="Current state. Select a site to inspect its receiver."></canvas><div class="hud"><b id="where"></b><span id="status">PAUSED</span></div><div class="legend" id="legend"></div></div>
+<div id="water"><div class="ey">Signed primary · time flows down</div><canvas id="history"></canvas></div>
+<div class="controls">
+<button id="back" title="Back one tick">↤</button><button id="play" class="primary">▶ Run</button><button id="next" title="One tick">+1</button><button id="batch">+64</button>
+<select aria-label="Ticks per second" id="speed"><option value="2">2 Hz</option><option value="8" selected>8 Hz</option><option value="24">24 Hz</option><option value="128">128 Hz</option></select>
+<div class="spacer"></div><span class="mono" id="tick"></span>
+</div>
+<input id="timeline" type="range" min="0" max="1" value="0" aria-label="Seek recorded history">
+<div id="note"></div><div id="error" role="alert"></div>
+</section>
+<aside class="instruments">
+<div class="ey">Live observations</div><div id="metrics"></div><div id="definition" class="muted"></div>
+<hr><div class="row"><div class="ey">Receiver</div><input type="number" id="site" value="0" min="0" aria-label="Site index"><button id="follow">Follow peak</button></div>
+<div id="values"></div>
+<div class="row"><select id="channel" aria-label="Inspect channel"></select><button id="terms">Trace inputs</button><button id="edit">Edit</button></div>
+<hr><div class="ey">Counterfactual</div>
+<p id="comparison">Keep an untouched twin at the same tick. Edit your branch and compare.</p>
+<div class="row"><button id="fork">Fork here</button><button id="undo">Use control</button></div>
+<hr><div class="ey">Substrate</div><div class="mono muted" id="fingerprint"></div>
+</aside>
+</main><dialog id="modal"><div class="row"><h2 id="modalTitle"></h2><div class="spacer"></div><button id="close">Close ×</button></div><div id="panel"></div></dialog>
+<script src="lab.js"></script><script src="events.js"></script></body></html>

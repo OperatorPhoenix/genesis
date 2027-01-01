@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'GENESIS (genesis-dynamics): Emergent Localized Structures, Six-Step Blind Motion Closure, Conservation
+  Obstructions, and Interactive Physics Laboratory'
+version: 0.1.4
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/genesis
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/genesis/blob/main/LICENSE
+abstract: Standalone Mathlib-only 82-module Lean 4 proof library (`Genesis`) and NumPy-only Python laboratory
+  (`genesis-dynamics`) investigating persistent localized clocks, travelers, five-step ambiguity vs. six-step
+  blind motion prediction closure, collision phase hiddenness, seven formal conservation and steering
+  obstruction families, an offline browser physics viewer, and 521 scoped encounter boundaries.
+keywords:
+- genesis
+- genesis-dynamics
+- emergent-structures
+- cellular-automata
+- predictive-closure
+- conservation-obstructions
+- lean4
+references:
+- type: report
+  title: 'P08: Emergent Localized Matter, Effective Physical Laws, and Formal Conservation Obstructions
+    on Saturating Hypergraph Substrates'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P08_emergent_matter_and_effective_physical_laws.md

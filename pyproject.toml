@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genesis-dynamics"
+version = "0.1.4"
+description = "GENESIS: Emergent localized structures, internal clocks, six-step blind motion closure, formal conservation obstructions, and offline interactive physics laboratory on saturating hypergraph substrates."
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Phoenix"}]
+keywords = [
+    "GENESIS",
+    "genesis-dynamics",
+    "saturating-hypergraph-dynamics",
+    "emergent-structures",
+    "conservation-obstructions",
+    "predictive-closure",
+    "formal-verification",
+    "Lean 4",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/genesis"
+Repository = "https://github.com/OperatorPhoenix/genesis"
+Issues = "https://github.com/OperatorPhoenix/genesis/issues"
+
+[project.scripts]
+genesis-dynamics = "genesis_dynamics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.md", "*.txt", "*.html", "*.css", "*.js", "*.sha256", "*.c", "*.lean"]

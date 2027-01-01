@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GENESIS · Research instruments</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09121a;color:#e4ecf5;font:15px/1.5 system-ui}
+header,main{max-width:1360px;margin:auto;padding:22px 4vw}header{display:flex;align-items:center;gap:22px;flex-wrap:wrap;border-bottom:1px solid #263642}
+header b{margin-right:auto;letter-spacing:.13em}a,.tag{color:#78e0c8}small,.hint,p{color:#a5bace}main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:3vw}
+button,input,select{border:1px solid #345163;background:#132430;color:inherit;border-radius:7px;font:inherit;padding:8px;cursor:pointer}
+nav button,input{display:block;width:100%;text-align:left;margin:0 0 5px}nav button{font-size:14px;border:1px solid transparent;background:none;color:#90a0ae}button b{display:inline-block;width:42px;font:12px monospace}button.available{color:#e1ecf7}button.selected,button:hover{border-color:#46c5ac;background:#153635;color:#83f3d7}
+h1{font-size:clamp(24px,4vw,38px);margin:6px 0;font-weight:540}h3{font-size:16px;font-weight:540}section{min-width:0}
+article,pre{padding:17px;background:#101e28;border:1px solid #263c49;border-radius:10px;margin:15px 0;overflow:auto}
+pre{max-height:490px;font-size:13px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:9px;border-bottom:1px solid #253a46;white-space:nowrap;font-size:13px}th{color:#9db3c5}label{display:inline-block;margin:0 12px 8px 0}select{margin-left:8px}code{overflow-wrap:anywhere;color:#ffce8d}summary{cursor:pointer}
+@media(max-width:740px){main{display:block}nav{display:flex;gap:5px;overflow:auto;margin-bottom:22px}nav button{white-space:nowrap;width:auto}article{padding:10px}header{gap:12px}header b{width:100%}}
+</style>
+<header><b>GENESIS &nbsp; / &nbsp; RESEARCH</b><a href="/?retention">Breather</a><a href="/?carrier">Mobile memory</a><a href="/?momentum">Variable drift</a><a href="/?rolling">Live lab</a><a href="/encounters.html">Encounters</a></header>
+<main><aside><input id="query" aria-label="Filter instruments" placeholder="Find a mechanism…"><nav id="nav"></nav><small>Bright entries have local results. Dim entries await a run.</small></aside>
+<section><div class="tag" id="id"></div><h1 id="title">Research instruments</h1><p id="context"></p><div id="result"></div><div id="command"></div><p id="meta"></p><details id="receipt" hidden><summary>Raw evidence</summary><pre id="raw"></pre></details></section></main>
+<script src="/research.js"></script></html>
